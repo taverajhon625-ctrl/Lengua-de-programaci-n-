@@ -1,0 +1,6 @@
+nombre=ana
+tiene_primiso="si"
+if tiene_primiso==True:
+    print(f"autorización a continuación {nombre}.")
+    else:
+        print(f"Permiso denegado {nombre}")    

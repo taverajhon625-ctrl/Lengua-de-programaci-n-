@@ -1,0 +1,6 @@
+es_VIP=True
+es=nueva=True
+if es_VIP or es_nuevo and edad<18:
+  print("promoción 2x1.")
+  else:
+    print("promoción estándar.")

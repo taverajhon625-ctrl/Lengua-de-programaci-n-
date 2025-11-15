@@ -1,0 +1,6 @@
+a=15
+d=14
+if "a==b":
+    print("Los números son iguales")
+    else:
+        print("Los números son diferentes")
